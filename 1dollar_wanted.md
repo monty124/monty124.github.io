@@ -4,7 +4,7 @@
 <tr><th>Numista</th><th>Year</th><th>Issue</th><th>Title</th><th>Comment</th><th>Average</th><th>Lowest</th><th>Highest</th></tr>
 <tr><td><a href="https://en.numista.com/2159" target="_blank">2159</a></td><td>1987</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait</td><td></td><td>22.00</td><td>19.00</td><td>25.00</td></tr>
 <tr><td><a href="https://en.numista.com/2158" target="_blank">2158</a></td><td>1988</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait - First Fleet Bicentenary</td><td></td><td>281.63</td><td>11.50</td><td>2350.70</td></tr>
-<tr><td><a href="https://en.numista.com/12605" target="_blank">12605</a></td><td>1992</td><td>mint</td><td>1 Dollar - Elizabeth II 3rd Portrait - Barcelona Olympics</td><td>or silver</td><td>21.13</td><td>15.40</td><td>27.00</td></tr>
+<tr><td><a href="https://en.numista.com/12605" target="_blank">12605</a></td><td>1992</td><td>mint</td><td>1 Dollar - Elizabeth II 3rd Portrait - Barcelona Olympics</td><td>or silver</td><td>18.20</td><td>15.40</td><td>21.00</td></tr>
 <tr><td><a href="https://en.numista.com/147674" target="_blank">147674</a></td><td>1992</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait - Barcelona Olympics - Silver Proof</td><td>or mint</td><td></td><td></td><td></td></tr>
 <tr><td><a href="https://en.numista.com/7356" target="_blank">7356</a></td><td>1996</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait - "Father of Federation"</td><td></td><td>23.33</td><td>19.00</td><td>26.00</td></tr>
 <tr><td><a href="https://en.numista.com/7357" target="_blank">7357</a></td><td>1997</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait - Sir Charles Kingsford Smith - Large Head</td><td></td><td>43.74</td><td>29.95</td><td>80.00</td></tr>
