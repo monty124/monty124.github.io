@@ -3,7 +3,6 @@
 <colgroup><col/><col/><col/><col/><col/><col/><col/><col/></colgroup>
 <tr><th>Numista</th><th>Year</th><th>Issue</th><th>Title</th><th>Comment</th><th>Average</th><th>Lowest</th><th>Highest</th></tr>
 <tr><td><a href="https://en.numista.com/2158" target="_blank">2158</a></td><td>1988</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait - First Fleet Bicentenary</td><td></td><td>281.63</td><td>11.50</td><td>2350.70</td></tr>
-<tr><td><a href="https://en.numista.com/147778" target="_blank">147778</a></td><td>1988</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait - Masterpieces in Silver; Stylised Kangaroo</td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href="https://en.numista.com/147777" target="_blank">147777</a></td><td>1990</td><td>proof</td><td>1 Dollar - Elizabeth II 3rd Portrait - Masterpieces in Silver; International Year of Peace</td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href="https://en.numista.com/147692" target="_blank">147692</a></td><td>1991</td><td>proof</td><td>1 Dollar - Elizabeth II 4th Portrait; Mob of Roos - Silver Proof</td><td></td><td></td><td></td><td></td></tr>
 <tr><td><a href="https://en.numista.com/12605" target="_blank">12605</a></td><td>1992</td><td>mint</td><td>1 Dollar - Elizabeth II 3rd Portrait - Barcelona Olympics</td><td>or silver</td><td>18.20</td><td>15.40</td><td>21.00</td></tr>
