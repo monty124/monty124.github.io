@@ -4,7 +4,7 @@
 <tr><th>Numista</th><th>Year</th><th>Issue</th><th>Title</th><th>Comment</th><th>Average</th><th>Lowest</th><th>Highest</th></tr>
 <tr><td><a href="https://en.numista.com/6761" target="_blank">6761</a></td><td>1966</td><td>proof</td><td>50 Cents - Elizabeth II 2nd Portrait</td><td></td><td>44.12</td><td>4.00</td><td>122.65</td></tr>
 <tr><td><a href="https://en.numista.com/904" target="_blank">904</a></td><td>1969</td><td>proof</td><td>50 Cents - Elizabeth II 2nd Portrait; Dodecagonal</td><td></td><td>14.12</td><td>9.99</td><td>16.00</td></tr>
-<tr><td><a href="https://en.numista.com/6178" target="_blank">6178</a></td><td>1970</td><td>proof</td><td>50 Cents - Elizabeth II 2nd Portrait - Captain Cook</td><td></td><td>4.71</td><td>1.95</td><td>10.99</td></tr>
+<tr><td><a href="https://en.numista.com/6178" target="_blank">6178</a></td><td>1970</td><td>proof</td><td>50 Cents - Elizabeth II 2nd Portrait - Captain Cook</td><td></td><td>51.00</td><td>51.00</td><td>51.00</td></tr>
 <tr><td><a href="https://en.numista.com/904" target="_blank">904</a></td><td>1971</td><td>proof</td><td>50 Cents - Elizabeth II 2nd Portrait; Dodecagonal</td><td></td><td>14.12</td><td>9.99</td><td>16.00</td></tr>
 <tr><td><a href="https://en.numista.com/904" target="_blank">904</a></td><td>1972</td><td>proof</td><td>50 Cents - Elizabeth II 2nd Portrait; Dodecagonal</td><td></td><td>14.12</td><td>9.99</td><td>16.00</td></tr>
 <tr><td><a href="https://en.numista.com/904" target="_blank">904</a></td><td>1973</td><td>proof</td><td>50 Cents - Elizabeth II 2nd Portrait; Dodecagonal</td><td></td><td>14.12</td><td>9.99</td><td>16.00</td></tr>
